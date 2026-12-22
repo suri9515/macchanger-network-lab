@@ -17,8 +17,14 @@ Can a network identify a trusted device solely by the MAC address it presents? I
 
 A new address can reflect a device privacy feature, hardware replacement or unauthorized activity. I would compare the observation with authentication records and device inventory before escalating. Where stronger assurance is required, I would evaluate certificate-based network authentication.
 
+## Interface verification
+
+![Current and permanent vendor labels after the change and after restoration](screenshots/mac.png)
+
+The top excerpt shows an unknown vendor for the temporary address. After restoration, both labels show VMware. The addresses are masked, so the vendor labels alone cannot prove an exact match.
+
 ## Scope and limitations
 
-The lab demonstrated an interface address change. It did not establish that an enterprise network admitted an unauthorized device. The public summary excludes raw captures, hardware addresses, screenshots and operational commands.
+The lab demonstrated an interface address change. It did not establish that an enterprise network admitted an unauthorized device. The public summary excludes raw captures, hardware addresses, unredacted screenshots and operational commands.
 
 [Portfolio](https://portfolio-xv5m.vercel.app/projects)
